@@ -2,7 +2,7 @@ import type { ArticleProps } from '../components/Article'
 import fs from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
-import yaml from 'js-yaml'
+import { load } from 'js-yaml'
 import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
@@ -108,7 +108,7 @@ export default function NewsPage({ articles, limit }: NewsPageProps) {
 export async function getStaticProps() {
   const articlesPath = path.join(process.cwd(), 'content/articles.yml')
   const fileContents = fs.readFileSync(articlesPath, 'utf8')
-  const articles = parseArticles(yaml.load(fileContents))
+  const articles = parseArticles(load(fileContents))
 
   return {
     props: {
