@@ -13,8 +13,8 @@ describe('parseArticles', () => {
     ])
 
     expect(articles).toHaveLength(1)
-    expect(articles[0].title).toBe('Example')
-    expect(articles[0].categories).toEqual(['AI', 'Cloud'])
+    expect(articles[0]?.title).toBe('Example')
+    expect(articles[0]?.categories).toEqual(['AI', 'Cloud'])
   })
 
   it('throws for invalid categories shape', () => {
