@@ -1,6 +1,6 @@
 import fs from 'fs'
 import path from 'path'
-import yaml from 'js-yaml'
+import { load } from 'js-yaml'
 import Link from 'next/link'
 import Head from 'next/head'
 import Banner from '../components/Banner'
@@ -50,7 +50,7 @@ export default function Home({ articles }: HomeProps) {
 export async function getStaticProps() {
   const articlesPath = path.join(process.cwd(), 'content/articles.yml')
   const fileContents = fs.readFileSync(articlesPath, 'utf8')
-  const articles = parseArticles(yaml.load(fileContents))
+  const articles = parseArticles(load(fileContents))
 
   return {
     props: {
