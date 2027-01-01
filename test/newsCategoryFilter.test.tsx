@@ -34,7 +34,7 @@ describe('filterArticlesByCategory', () => {
   it('filters case-insensitively by category', () => {
     const filtered = filterArticlesByCategory(mockArticles, 'ai')
     expect(filtered).toHaveLength(1)
-    expect(filtered[0].title).toBe('Article One')
+    expect(filtered[0]?.title).toBe('Article One')
   })
 })
 
