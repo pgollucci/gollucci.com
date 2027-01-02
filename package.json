@@ -36,13 +36,13 @@
     "type": "tsc --noEmit"
   },
   "dependencies": {
-    "@mdx-js/loader": "3.2.0",
-    "@mdx-js/react": "3.2.0",
+    "@mdx-js/loader": "3.2.1",
+    "@mdx-js/react": "3.2.1",
     "@next/mdx": "16.5.3",
     "buffer": "6.0.3",
     "dotenv": "18.0.10",
     "jest-environment-jsdom": "30.5.2",
-    "js-yaml": "5.6.2",
+    "js-yaml": "5.7.0",
     "next": "16.5.3",
     "next-safe": "3.5.0",
     "react": "19.3.1",
